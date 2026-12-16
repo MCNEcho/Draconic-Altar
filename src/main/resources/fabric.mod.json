@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "altartracker",
+  "version": "${version}",
+  "name": "Altar Tracker",
+  "description": "Tracks your own Draconic Altar sacrifices on Hypixel SkyBlock and compares them with the expected odds. Read-only: it never sends chat, commands or clicks.",
+  "authors": ["MCNEcho"],
+  "contact": {
+    "sources": "https://github.com/MCNEcho/Draconic-Altar"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "io.github.mcnecho.altartracker.AltarTrackerMod"
+      }
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=${fabric_kotlin_version}",
+    "hypixel-mod-api": ">=${hypixel_mod_api_version}"
+  }
+}

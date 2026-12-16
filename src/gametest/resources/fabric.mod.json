@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "altartracker-gametest",
+  "version": "1.0.2",
+  "name": "Altar Tracker game tests",
+  "description": "Test-only mod. Never shipped. 'provides' stands in for the Hypixel Mod API, which only exists on Modrinth and is not used before step 6.",
+  "environment": "client",
+  "provides": ["hypixel-mod-api"],
+  "entrypoints": {
+    "fabric-client-gametest": [
+      { "adapter": "kotlin", "value": "io.github.mcnecho.altartracker.gametest.AltarScreenGameTest" }
+    ],
+    "client": [
+      { "adapter": "kotlin", "value": "io.github.mcnecho.altartracker.gametest.ControlCommand" }
+    ]
+  },
+  "depends": { "altartracker": "*" }
+}
